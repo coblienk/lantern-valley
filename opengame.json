@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opengame.io/schema/opengame.json",
+  "title": "Lantern Valley",
+  "tagline": "auto",
+  "description": "Build a living village where happiness glows: 48 buildings, 12 festivals, 240 villagers, 6 seasons. Every home hangs a lantern — bright when food, work, rest and joy are met, dim when a need is missing. Upgrade to Lv3 and celebrate a festival every season.",
+  "genre": "auto",
+  "kind": "game",
+  "build": {
+    "output": "."
+  },
+  "controls": "auto",
+  "players": {
+    "mode": "single"
+  }
+}
